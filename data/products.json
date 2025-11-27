@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Leather Wallet",
+    "shortDescription": "Durable leather wallet for daily use.",
+    "fullDescription": "A handcrafted leather wallet featuring six card slots, a spacious cash compartment, and quick-access pockets. Built for long-term durability.",
+    "price": 1299,
+    "date": "2025-11-01T10:00:00.000Z",
+    "priority": "medium",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Leather+Wallet",
+    "category": "accessories"
+  },
+  {
+    "id": 2,
+    "title": "Wireless Earbuds X2",
+    "shortDescription": "Compact Bluetooth earbuds with 24h battery.",
+    "fullDescription": "Bluetooth 5.3 earbuds with deep bass, clear voice calls, and water resistance. Provides up to 24 hours of playtime with the charging case.",
+    "price": 2599,
+    "date": "2025-10-20T08:30:00.000Z",
+    "priority": "high",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Wireless+Earbuds",
+    "category": "electronics"
+  },
+  {
+    "id": 3,
+    "title": "Organic Green Tea Pack",
+    "shortDescription": "50-bag organic green tea pack.",
+    "fullDescription": "A refreshing blend of organic tea leaves rich in antioxidants. Individually packed tea bags for daily use.",
+    "price": 499,
+    "date": "2025-09-15T07:00:00.000Z",
+    "priority": "low",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Green+Tea",
+    "category": "grocery"
+  },
+  {
+    "id": 4,
+    "title": "Minimalist Desk Lamp",
+    "shortDescription": "LED desk lamp with adjustable brightness.",
+    "fullDescription": "A USB-powered LED desk lamp featuring multi-level brightness control and eye-soothing light technology.",
+    "price": 1799,
+    "date": "2025-11-10T12:00:00.000Z",
+    "priority": "medium",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Desk+Lamp",
+    "category": "home"
+  },
+  {
+    "id": 5,
+    "title": "Yoga Mat Pro",
+    "shortDescription": "Eco-friendly non-slip yoga mat.",
+    "fullDescription": "A durable and portable 6mm yoga mat with non-toxic materials and water-resistant surface. Ideal for both home and studio workouts.",
+    "price": 999,
+    "date": "2025-08-05T06:00:00.000Z",
+    "priority": "low",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Yoga+Mat",
+    "category": "fitness"
+  },
+  {
+    "id": 6,
+    "title": "Wooden Cutting Board",
+    "shortDescription": "Premium wooden cutting board for kitchen use.",
+    "fullDescription": "A thick, durable, double-sided cutting board made from high-quality wood. Ideal for cutting vegetables and meat separately.",
+    "price": 699,
+    "date": "2025-10-02T09:15:00.000Z",
+    "priority": "medium",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Cutting+Board",
+    "category": "kitchen"
+  },
+  {
+    "id": 7,
+    "title": "Classic Cotton Shirt",
+    "shortDescription": "Comfortable cotton shirt for men/women.",
+    "fullDescription": "A breathable 100% cotton shirt suitable for office, casual wear, and daily use. Available in multiple sizes and colors.",
+    "price": 899,
+    "date": "2025-07-20T11:00:00.000Z",
+    "priority": "low",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Cotton+Shirt",
+    "category": "clothing"
+  },
+  {
+    "id": 8,
+    "title": "Portable Charger 10000mAh",
+    "shortDescription": "Slim power bank with dual USB output.",
+    "fullDescription": "Lightweight and travel-friendly power bank supporting fast charging with protective safety circuits.",
+    "price": 1399,
+    "date": "2025-11-18T14:00:00.000Z",
+    "priority": "high",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Powerbank",
+    "category": "electronics"
+  },
+  {
+    "id": 9,
+    "title": "Ceramic Coffee Mug",
+    "shortDescription": "450ml ceramic mug with heat-proof handle.",
+    "fullDescription": "Microwave and dishwasher-safe ceramic mug with premium glaze coating. Ideal for coffee lovers.",
+    "price": 349,
+    "date": "2025-06-30T05:00:00.000Z",
+    "priority": "low",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Coffee+Mug",
+    "category": "home"
+  },
+  {
+    "id": 10,
+    "title": "Kids Building Blocks Set",
+    "shortDescription": "120-piece colorful building block toy.",
+    "fullDescription": "A creative learning toy set containing safe, colorful building blocks that encourage imagination and fine motor skills.",
+    "price": 1499,
+    "date": "2025-05-10T10:00:00.000Z",
+    "priority": "medium",
+    "imageUrl": "https://via.placeholder.com/600x400?text=Building+Blocks",
+    "category": "toys"
+  }
+]
